@@ -1,1 +1,1 @@
-h
+The best way to see the difference between the four scenarios is to look at the amount of time each scenario took to complete and how many processes could not be executed due to memory constraints. Another way to interpret how successful our scenarios were would be to compare the amount of page faults that occur. We think these will be our three main data points and we will most likely be able to create graphs highlighting the differences and making the data easy to read and understand! 
