@@ -55,10 +55,10 @@ Since we have given a general description of our main data structures, we are go
       it is ready for a new process. Additionally the memory is freed so it can be used by later processes.
 
 
-**My Malloc:**
+**my_malloc():**
 * Traverses through the double linked lists of nodes until it finds the node where a gap which is large enough between its starting memory location and the previous node's ending memory location.
 * Once this memory block is found, it performs a standard linked list insertion, but it makes sure that the next process starts where the previous process ended and the new process ends after required memory units after it starts.
 
-**My Free:**
+**my_free():**
 * This frees the memory by removing the node from the double linked list.
 
