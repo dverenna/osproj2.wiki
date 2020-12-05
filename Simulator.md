@@ -23,7 +23,7 @@ Since we have given a general description of our main data structures, we are go
 * We begin our simulator by clearing the memory in our linked list.
 * Next we initialize all of our necessary variables like, memory size, processor speed, processor counts for all four processors, four memory pointers, etc.
 * We initialize our ready queue and our result queue and set our process count to 0.
-* After this we initialize the for the RNG.
+* After this we initialize the seeds for the RNG.
 * After this we initialize our map that will be used to store processes that memory is too fragmented to currently accept.
 * The next step is to initialize our process placeholders which will signify the program when a processor is available.
 * We then set the total memory size in kilobytes so that the rear node of our linked list has the proper value for each scenario.
