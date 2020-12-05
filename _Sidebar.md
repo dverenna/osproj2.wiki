@@ -1,6 +1,6 @@
 [Home](Home)
   
-[First Fit Methodology](First Fit Methodology)
+[Methodology](Methodology)
 
 [Simulator](Simulator)
 
