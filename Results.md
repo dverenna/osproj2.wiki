@@ -31,7 +31,7 @@
   7, 2, 1, 11, 12, 3, 10, 14, 13, 9, 16, 17, 15, 18, 19, 20, 23, 22, 25, 26, 21, 28, 30, 29, 32, 27, 31, 33, 24, 34, 35, 4, 6, 36, 39, 5 (0 and 39 were skipped)
 
 * ## Analysis
-  One major thing of note was that the ordering for scenarios 1, 2, and 3 were identical. This lines up with the graphs of turnaround and wait times above. This is mainly due to all the processes being scheduled by the same method (FIFO) and memory not being a concern for these processes. This is confirmed by the fact that scenario 4 has a drastically different ordering. This is due to both the removal of processes 0 and 39 due to memory constraints, and the fact that the way that the 1MB of memory was fragmented caused some processes to have precedence over others. For example, process 3 finishes after processes 7, 11, and 12, all of which it would normally have finished before if it weren't for the fragmentation due to process 1 and 2's large sizes.
+  One important thing to note was that the ordering for scenarios 1, 2, and 3 were identical. This lines up with the graphs of turnaround and wait times above. This is mainly due to all the processes being scheduled by the same method (FIFO) and memory not being a concern for these processes. This is confirmed by the fact that scenario 4 has a drastically different ordering. This is due to both the removal of processes 0 and 39 due to memory constraints, and the fact that the way that the 1MB of memory was fragmented caused some processes to have precedence over others. For example, process 3 finishes after processes 7, 11, and 12, all of which it would normally have finished before if it weren't for the fragmentation due to process 1 and 2's large sizes.
 
 # Comparison of Total Time in Nanoseconds:
 
