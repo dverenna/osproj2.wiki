@@ -5,10 +5,10 @@ Processor:
 
 Process:
 * We have made our process into an object. Our process object contains:
-*     Integer for ID and Memory requirement
-*     A long long integer for our burst time, arrival time, and end time of the process. We did this so, we won't have to worry about a process having 
-      requiring more memory to store one of these variables.
-*     We made our memory location an integer pointer, so we can easily locate our process in our processors and in our memory.  
+* Integer for ID and Memory requirement
+* A long long integer for our burst time, arrival time, and end time of the process. We did this so, we won't have to worry about a process having 
+  requiring more memory to store one of these variables.
+* We made our memory location an integer pointer, so we can easily locate our process in our processors and in our memory.  
 
 Memory Management:
 * To manage our memory we decided to use a linked list of nodes.
