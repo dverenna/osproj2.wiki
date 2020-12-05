@@ -57,7 +57,7 @@ Since we have given a general description of our main data structures, we are go
 
 **My Malloc:**
 * Traverses through the double linked lists of nodes until it finds the node where a gap which is large enough between its starting memory location and the previous node's ending memory location.
-*Once this memory block is found, it performs a standard linked list insertion, but it makes sure that the next process starts where the previous process ended and the new process ends after required memory units after it starts.
+* Once this memory block is found, it performs a standard linked list insertion, but it makes sure that the next process starts where the previous process ended and the new process ends after required memory units after it starts.
 
 **My Free:**
 * This frees the memory by removing the node from the double linked list.
