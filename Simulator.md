@@ -53,8 +53,7 @@ Since we have given a general description of our main data structures, we are go
     - If the process is completed  at that point, the end time is then set to the cycle where the process actually ended, and the clock is rolled back 
       to the final cycle of the process. The process is then put into the result queue, and the processor is set to having a dummy process so it knows 
       it is ready for a new process. Additionally the memory is freed so it can be used by later processes.
-*  After this, we stop the timer and put the end time into the process node.
-* We add the node to our result queue and print the results.
+
 
 **My Malloc:**
 * Traverses through the double linked lists of nodes until it finds the node where a gap which is large enough between its starting memory location and the previous node's ending memory location.
